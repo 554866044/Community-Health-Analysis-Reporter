@@ -1,0 +1,326 @@
+{
+  "version": "report-20260521043947-87662504",
+  "generated_at": "2026-05-21T04:44:30.512859+00:00",
+  "summary_metrics": [
+    {
+      "key": "total_posts",
+      "label": "帖子总数",
+      "value": 159.0,
+      "unit": ""
+    },
+    {
+      "key": "avg_heat",
+      "label": "平均热度",
+      "value": 0.0,
+      "unit": ""
+    },
+    {
+      "key": "issue_ratio",
+      "label": "问题求助占比",
+      "value": 0.2138,
+      "unit": "ratio"
+    },
+    {
+      "key": "negative_ratio",
+      "label": "消极情感占比",
+      "value": 0.5723,
+      "unit": "ratio"
+    }
+  ],
+  "category_table": [
+    {
+      "category": "社区运营",
+      "count": 117,
+      "ratio": 0.7358,
+      "avg_heat": 0.0
+    },
+    {
+      "category": "问题求助",
+      "count": 34,
+      "ratio": 0.2138,
+      "avg_heat": 0.0
+    },
+    {
+      "category": "产品反馈",
+      "count": 5,
+      "ratio": 0.0314,
+      "avg_heat": 0.0
+    },
+    {
+      "category": "经验分享",
+      "count": 3,
+      "ratio": 0.0189,
+      "avg_heat": 0.0
+    }
+  ],
+  "heat_distribution": [
+    {
+      "bucket": "low",
+      "count": 159
+    },
+    {
+      "bucket": "medium",
+      "count": 0
+    },
+    {
+      "bucket": "high",
+      "count": 0
+    }
+  ],
+  "trend_series": [
+    {
+      "date": "2026-05-16",
+      "posts": 23,
+      "avg_heat": 0.0
+    },
+    {
+      "date": "2026-05-17",
+      "posts": 23,
+      "avg_heat": 0.0
+    },
+    {
+      "date": "2026-05-18",
+      "posts": 75,
+      "avg_heat": 0.0
+    },
+    {
+      "date": "2026-05-19",
+      "posts": 38,
+      "avg_heat": 0.0
+    }
+  ],
+  "category_heat_matrix": [
+    {
+      "category": "社区运营",
+      "low": 117,
+      "medium": 0,
+      "high": 0
+    },
+    {
+      "category": "经验分享",
+      "low": 3,
+      "medium": 0,
+      "high": 0
+    },
+    {
+      "category": "问题求助",
+      "low": 34,
+      "medium": 0,
+      "high": 0
+    },
+    {
+      "category": "产品反馈",
+      "low": 5,
+      "medium": 0,
+      "high": 0
+    }
+  ],
+  "top_posts": [
+    {
+      "title": "每一行信息提取到Excel表格里，然后每一页的数据也提取到数据里，最后在翻页循环\n10",
+      "category": "社区运营",
+      "heat": 0.0,
+      "created_at": "2026-05-19 15:38:00+00:00"
+    },
+    {
+      "title": "影刀没法在指定位置新建excel，只能打开已有的excel",
+      "category": "社区运营",
+      "heat": 0.0,
+      "created_at": "2026-05-19 15:37:00+00:00"
+    },
+    {
+      "title": "如何把手机的卡片数据以列表形式保存下来",
+      "category": "社区运营",
+      "heat": 0.0,
+      "created_at": "2026-05-19 15:36:00+00:00"
+    },
+    {
+      "title": "if图像、窗口，不管是否存在，都执行else操作。",
+      "category": "社区运营",
+      "heat": 0.0,
+      "created_at": "2026-05-19 15:34:00+00:00"
+    },
+    {
+      "title": "更改文件夹内的·jpg图片名称流程失败",
+      "category": "社区运营",
+      "heat": 0.0,
+      "created_at": "2026-05-19 15:26:00+00:00"
+    },
+    {
+      "title": "影刀学院 讲魔法指令的老师声音好小 听不清楚。。。",
+      "category": "社区运营",
+      "heat": 0.0,
+      "created_at": "2026-05-19 15:14:00+00:00"
+    },
+    {
+      "title": "如何提取网页hrdden的元素",
+      "category": "社区运营",
+      "heat": 0.0,
+      "created_at": "2026-05-19 15:08:00+00:00"
+    },
+    {
+      "title": "动态元素",
+      "category": "社区运营",
+      "heat": 0.0,
+      "created_at": "2026-05-19 15:02:00+00:00"
+    },
+    {
+      "title": "最近使用微信OCR识别出现卡住的情况，大家有遇到过吗？是怎么解决的。",
+      "category": "社区运营",
+      "heat": 0.0,
+      "created_at": "2026-05-19 14:42:00+00:00"
+    },
+    {
+      "title": "回到上一页",
+      "category": "社区运营",
+      "heat": 0.0,
+      "created_at": "2026-05-19 14:42:00+00:00"
+    }
+  ],
+  "insights_markdown": "在该时间段内，报告基于当前样本给出阶段性判断。样本规模可用于阶段性观察，结论仅适用于本次时间片。\n\n建议结合后续时间窗口连续观察，以降低单一时间片带来的偏差。\n\n当前内容结构已完成统计，但 LLM 深度文案生成失败，已回退到基础结论。\n\n请重点查看分类占比表、情感分布和热度矩阵，识别结构性偏差。\n\n健康度评估应使用情感与社区价值双轴模型：\n- 负面 + 问题反馈：高价值信号\n- 负面 + 闲聊/抱怨：风险信号\n\n当前为自动降级结果，请以图表数据为准。\n\n建议优先读取“分类 × 情感”与“分类 × 热度层级”两张矩阵，在该时间段内识别关键交叉信号。\n\n行动策略建议：\n1. 优先回应高热问题求助\n2. 对高风险闲聊负面内容设置治理阈值\n3. 连续观察 2-4 个时间片再做策略收敛",
+  "metadata": {
+    "pipeline": "backend-owned",
+    "schema_version": "2.0"
+  },
+  "sentiment_distribution": [
+    {
+      "sentiment": "positive",
+      "label": "积极",
+      "count": 3,
+      "ratio": 0.0189
+    },
+    {
+      "sentiment": "neutral",
+      "label": "中性",
+      "count": 65,
+      "ratio": 0.4088
+    },
+    {
+      "sentiment": "negative",
+      "label": "消极",
+      "count": 91,
+      "ratio": 0.5723
+    }
+  ],
+  "category_sentiment_matrix": [
+    {
+      "category": "community_ops",
+      "positive": 3,
+      "neutral": 56,
+      "negative": 58
+    },
+    {
+      "category": "experience",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 1
+    },
+    {
+      "category": "issue",
+      "positive": 0,
+      "neutral": 4,
+      "negative": 30
+    },
+    {
+      "category": "product_feedback",
+      "positive": 0,
+      "neutral": 3,
+      "negative": 2
+    }
+  ],
+  "health_metrics": [
+    {
+      "label": "高价值信号（消极+问题求助）",
+      "count": 30,
+      "ratio": 0.1887,
+      "assessment": "healthy"
+    },
+    {
+      "label": "健康度威胁（消极+闲聊）",
+      "count": 58,
+      "ratio": 0.3648,
+      "assessment": "danger"
+    }
+  ],
+  "report_sections": {
+    "summary": "在该时间段内，报告基于当前样本给出阶段性判断。样本规模可用于阶段性观察，结论仅适用于本次时间片。\n\n建议结合后续时间窗口连续观察，以降低单一时间片带来的偏差。",
+    "content_structure": "当前内容结构已完成统计，但 LLM 深度文案生成失败，已回退到基础结论。\n\n请重点查看分类占比表、情感分布和热度矩阵，识别结构性偏差。",
+    "health_assessment": "健康度评估应使用情感与社区价值双轴模型：\n- 负面 + 问题反馈：高价值信号\n- 负面 + 闲聊/抱怨：风险信号\n\n当前为自动降级结果，请以图表数据为准。",
+    "cross_insights": "建议优先读取“分类 × 情感”与“分类 × 热度层级”两张矩阵，在该时间段内识别关键交叉信号。",
+    "action_strategy": "行动策略建议：\n1. 优先回应高热问题求助\n2. 对高风险闲聊负面内容设置治理阈值\n3. 连续观察 2-4 个时间片再做策略收敛"
+  },
+  "report_narratives": {
+    "summary_callouts": [
+      {
+        "icon": "⏱",
+        "title": "时间片观察",
+        "body": "结论仅适用于当前样本时间段",
+        "tone": "warning",
+        "highlight": "避免外推"
+      },
+      {
+        "icon": "🧪",
+        "title": "模型降级",
+        "body": "文案由后端回退模板生成",
+        "tone": "signal",
+        "highlight": "可继续使用图表"
+      },
+      {
+        "icon": "📉",
+        "title": "样本提醒",
+        "body": "样本规模可用于阶段性观察",
+        "tone": "warning",
+        "highlight": "谨慎解读"
+      }
+    ],
+    "dashboard_captions": {
+      "category_distribution": "分类占比用于识别讨论重心，在该时间段内需重点关注是否过度集中。",
+      "sentiment_distribution": "情感结果只能反映阶段氛围，不能直接推断社区整体健康度。",
+      "heat_distribution": "热度层级可用于识别资源优先级，建议结合类别一起看。",
+      "trend_series": "时间趋势建议连续观察多期，单期波动不应过度解读。",
+      "category_sentiment_matrix": "通过情感与类别交叉识别高价值反馈与潜在风险。",
+      "category_heat_matrix": "热度与类别交叉用于定位高影响内容类型。"
+    },
+    "content_structure_notice": {
+      "title": "结构提示",
+      "body": "当前为降级文案，请优先参考分类表与趋势图。",
+      "tone": "warning"
+    },
+    "health_risk_notice": {
+      "title": "健康提示",
+      "body": "请按双轴模型解读负面信号，避免将负面占比直接视为不健康。",
+      "tone": "risk"
+    },
+    "cross_insight_notice": {
+      "title": "交叉提示",
+      "body": "优先看“情感×类型”“热度×类型”两组交叉数据。",
+      "tone": "signal"
+    },
+    "action_items": [
+      {
+        "priority": "P0",
+        "tone": "action",
+        "title": "建立分级响应",
+        "description": "对高热问题反馈设置 24 小时响应SLA。"
+      },
+      {
+        "priority": "P1",
+        "tone": "opportunity",
+        "title": "沉淀经验内容",
+        "description": "将高互动问题整理为经验帖，降低重复提问。"
+      },
+      {
+        "priority": "P1",
+        "tone": "warning",
+        "title": "治理风险闲聊",
+        "description": "对高负面闲聊增加版务干预与引导模板。"
+      },
+      {
+        "priority": "P2",
+        "tone": "trend",
+        "title": "连续观测",
+        "description": "按周输出同结构报告，追踪关键指标趋势。"
+      }
+    ]
+  }
+}
